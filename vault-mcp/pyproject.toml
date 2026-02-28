@@ -1,0 +1,13 @@
+[project]
+name = "vault-mcp"
+version = "0.1.0"
+description = "Personal memory MCP server for Claude Code"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
